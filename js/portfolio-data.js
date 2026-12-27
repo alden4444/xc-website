@@ -176,7 +176,7 @@ window.XPLORER_PORTFOLIO = [
     "ipo": true,
     "outcome": "IPO",
     "logo": "assets/logos/uber.png",
-    "href": "",
+    "href": "https://www.uber.com/",
     "photo": "",
     "closed": false,
     "logoHasName": true
@@ -189,7 +189,7 @@ window.XPLORER_PORTFOLIO = [
     "ipo": true,
     "outcome": "IPO",
     "logo": "assets/logos/fiscalnote.png",
-    "href": "",
+    "href": "https://fiscalnote.com/",
     "photo": "",
     "closed": false,
     "logoHasName": true
@@ -351,6 +351,45 @@ window.XPLORER_PORTFOLIO = [
     "logoHasName": true
   },
   {
+    "name": "Airkit",
+    "desc": "AI customer service automation",
+    "sector": "Enterprise",
+    "exit": true,
+    "ipo": false,
+    "outcome": "Acquired by Salesforce",
+    "logo": "assets/logos/airkit.png",
+    "href": "",
+    "photo": "",
+    "closed": false,
+    "logoHasName": true
+  },
+  {
+    "name": "Pachama",
+    "desc": "Carbon credit verification",
+    "sector": "Energy",
+    "exit": true,
+    "ipo": false,
+    "outcome": "Acquired by Carbon Direct",
+    "logo": "assets/logos/pachama.png",
+    "href": "https://relae.co/",
+    "photo": "",
+    "closed": false,
+    "logoHasName": true
+  },
+  {
+    "name": "Emitwise",
+    "desc": "Carbon accounting for industry",
+    "sector": "Energy",
+    "exit": true,
+    "ipo": false,
+    "outcome": "Acquired by Green Project",
+    "logo": "assets/logos/emitwise.png",
+    "href": "https://emitwise.com/",
+    "photo": "",
+    "closed": false,
+    "logoHasName": true
+  },
+  {
     "name": "Stridar",
     "desc": "Modular robotic systems",
     "sector": "Defense",
@@ -417,7 +456,7 @@ window.XPLORER_PORTFOLIO = [
   },
   {
     "name": "Rise & Puff",
-    "desc": "Clean-ingredient tortillas and quesadillas",
+    "desc": "Automated tortilla and quesadilla production",
     "sector": "Automation",
     "exit": false,
     "ipo": false,
@@ -449,7 +488,7 @@ window.XPLORER_PORTFOLIO = [
     "ipo": false,
     "outcome": "",
     "logo": "assets/logos/burro.png",
-    "href": "",
+    "href": "https://burro.ai/",
     "photo": "assets/companies/burro.jpg",
     "closed": false,
     "logoHasName": true
@@ -465,7 +504,7 @@ window.XPLORER_PORTFOLIO = [
     "href": "https://fourgrowers.com/",
     "photo": "assets/companies/four-growers.jpg",
     "closed": false,
-    "logoHasName": true
+    "logoHasName": false
   },
   {
     "name": "EverestLabs",
@@ -489,32 +528,6 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/ampcontrol.png",
     "href": "https://www.ampcontrol.io/",
-    "photo": "",
-    "closed": false,
-    "logoHasName": true
-  },
-  {
-    "name": "Emitwise",
-    "desc": "Carbon accounting for industry",
-    "sector": "Energy",
-    "exit": false,
-    "ipo": false,
-    "outcome": "",
-    "logo": "assets/logos/emitwise.png",
-    "href": "https://emitwise.com/",
-    "photo": "",
-    "closed": false,
-    "logoHasName": true
-  },
-  {
-    "name": "Pachama",
-    "desc": "Carbon credit verification",
-    "sector": "Energy",
-    "exit": false,
-    "ipo": false,
-    "outcome": "",
-    "logo": "assets/logos/pachama.png",
-    "href": "https://relae.co/",
     "photo": "",
     "closed": false,
     "logoHasName": true
@@ -559,19 +572,6 @@ window.XPLORER_PORTFOLIO = [
     "logoHasName": true
   },
   {
-    "name": "Airkit",
-    "desc": "AI customer service automation",
-    "sector": "Enterprise",
-    "exit": false,
-    "ipo": false,
-    "outcome": "",
-    "logo": "assets/logos/airkit.png",
-    "href": "",
-    "photo": "",
-    "closed": false,
-    "logoHasName": true
-  },
-  {
     "name": "AnyRoad",
     "desc": "Experience relationship management",
     "sector": "Enterprise",
@@ -579,7 +579,7 @@ window.XPLORER_PORTFOLIO = [
     "ipo": false,
     "outcome": "",
     "logo": "assets/logos/anyroad.png",
-    "href": "",
+    "href": "https://www.anyroad.com/",
     "photo": "",
     "closed": false,
     "logoHasName": true
@@ -593,19 +593,6 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/beacon.png",
     "href": "https://www.beacon.com/",
-    "photo": "",
-    "closed": false,
-    "logoHasName": true
-  },
-  {
-    "name": "Digisure",
-    "desc": "Embedded insurance infrastructure",
-    "sector": "Mobility",
-    "exit": false,
-    "ipo": false,
-    "outcome": "",
-    "logo": "assets/logos/digisure.png",
-    "href": "https://digisure.ai/",
     "photo": "",
     "closed": false,
     "logoHasName": true
@@ -689,6 +676,19 @@ window.XPLORER_PORTFOLIO = [
     "logoHasName": false
   },
   {
+    "name": "Digisure",
+    "desc": "Embedded insurance infrastructure",
+    "sector": "Mobility",
+    "exit": false,
+    "ipo": false,
+    "outcome": "",
+    "logo": "assets/logos/digisure.png",
+    "href": "",
+    "photo": "",
+    "closed": true,
+    "logoHasName": true
+  },
+  {
     "name": "Edify",
     "desc": "Cloud contact center software",
     "sector": "Enterprise",
@@ -743,7 +743,7 @@ window.XPLORER_PORTFOLIO = [
   {
     "name": "Reva Tech",
     "desc": "Real estate leasing software",
-    "sector": "Health",
+    "sector": "Enterprise",
     "exit": false,
     "ipo": false,
     "outcome": "",

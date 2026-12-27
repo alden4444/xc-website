@@ -412,14 +412,35 @@
 }
 
 .pf-card.is-closed {
-  opacity: 0.4;
   filter: grayscale(1);
-  background-color: rgba(8, 17, 30, 0.36);
+  background-color: rgba(8, 17, 30, 0.78);
+  border-color: rgba(127, 178, 234, 0.11);
 }
 
 .pf-card.is-closed:hover {
-  border-color: var(--hair);
-  background-color: rgba(8, 17, 30, 0.42);
+  border-color: rgba(127, 178, 234, 0.16);
+  background-color: rgba(8, 17, 30, 0.82);
+}
+
+.pf-card.is-closed .pf-card__media {
+  background: rgba(8, 17, 30, 0.92);
+}
+
+.pf-card.is-closed .pf-card__plate-logo,
+.pf-card.is-closed .pf-card__photo {
+  opacity: 0.42;
+}
+
+.pf-card.is-closed .pf-card__name {
+  color: #9ba8b8;
+}
+
+.pf-card.is-closed .pf-card__desc {
+  color: #7f90a3;
+}
+
+.pf-card.is-closed .pf-card__sector {
+  color: #718397;
 }
 
 .pf-card__inner {
@@ -493,8 +514,8 @@
 }
 
 .pf-card__wordmark {
-  height: 22px;
-  max-width: 148px;
+  height: 25px;
+  max-width: 164px;
   width: auto;
   object-fit: contain;
   object-position: left center;
