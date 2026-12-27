@@ -10,7 +10,7 @@
   <link rel="icon" href="assets/favicon.ico">
   <link rel="stylesheet" href="css/fonts.css?v=20">
   <link rel="stylesheet" href="css/tokens.css?v=20">
-  <link rel="stylesheet" href="css/layout.css?v=23">
+  <link rel="stylesheet" href="css/layout.css?v=24">
   <link rel="stylesheet" href="css/sections.css?v=24">
 </head>
 <body>
@@ -61,10 +61,12 @@
       </nav>
     </aside>
 
-    <!-- Locked Right Stage: Stationary GrainGradient Shader + Architectural Prism X + Stationary Hairline + Rotary Wheel -->
+    <!-- Locked Right Stage: Stationary GrainGradient Shader + Muted Blurred Canvas Hero + Stationary Hairline + Rotary Wheel -->
     <main class="stage is-overview" data-stage-page="0">
       <div id="hero-shader" class="stage__shader" aria-hidden="true"></div>
-      <div id="hero-prism" class="stage__prism" aria-hidden="true"></div>
+      <div class="stage__hero-photo" aria-hidden="true">
+        <img class="stage__hero-photo__img" src="assets/canvas-robot.jpg" alt="">
+      </div>
       <div class="stage__datum" aria-hidden="true"></div>
 
       <div class="wheel">
@@ -233,6 +235,5 @@
   <script src="js/portfolio-data.js?v=27" defer></script>
   <script src="js/main.js?v=25" defer></script>
   <script src="js/shader.js?v=21" defer></script>
-  <script src="js/hero-prism.js?v=1" defer></script>
 </body>
 </html>
