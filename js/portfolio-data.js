@@ -703,7 +703,7 @@ window.XPLORER_PORTFOLIO = [
   },
   {
     "name": "Magway",
-    "desc": "Underground magnetic freight delivery",
+    "desc": "Underground robotic freight delivery",
     "sector": "Logistics",
     "exit": false,
     "ipo": false,
