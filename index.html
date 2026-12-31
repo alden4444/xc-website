@@ -8,10 +8,10 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none';">
   <meta name="referrer" content="no-referrer">
   <link rel="icon" href="assets/favicon.ico">
-  <link rel="stylesheet" href="css/fonts.css?v=20">
-  <link rel="stylesheet" href="css/tokens.css?v=20">
-  <link rel="stylesheet" href="css/layout.css?v=25">
-  <link rel="stylesheet" href="css/sections.css?v=25">
+  <link rel="stylesheet" href="css/fonts.css?v=21">
+  <link rel="stylesheet" href="css/tokens.css?v=21">
+  <link rel="stylesheet" href="css/layout.css?v=26">
+  <link rel="stylesheet" href="css/sections.css?v=26">
 </head>
 <body>
   <a class="skip-link" href="#overview">Skip to content</a>
@@ -61,11 +61,15 @@
       </nav>
     </aside>
 
-    <!-- Locked Right Stage: Stationary GrainGradient Shader + Muted Blurred Canvas Hero + Stationary Hairline + Rotary Wheel -->
+    <!-- Locked Right Stage: Stationary GrainGradient Shader + Rolling Blur-Dissolve Hero Reel + Stationary Hairline + Rotary Wheel -->
     <main class="stage is-overview" data-stage-page="0">
       <div id="hero-shader" class="stage__shader" aria-hidden="true"></div>
-      <div class="stage__hero-photo" aria-hidden="true">
-        <img class="stage__hero-photo__img" src="assets/canvas-robot.jpg" alt="">
+      <div class="stage__hero-photo" data-hero-reel="6400" aria-hidden="true">
+        <img class="stage__hero-photo__img stage__hero-photo__img--canvas is-active" src="assets/canvas-robot.jpg" alt="">
+        <img class="stage__hero-photo__img stage__hero-photo__img--zipline" src="assets/zipline-drone.jpg" alt="">
+        <img class="stage__hero-photo__img stage__hero-photo__img--farmwise" src="assets/farmwise-robot.jpg" alt="">
+        <img class="stage__hero-photo__img stage__hero-photo__img--path" src="assets/companies/path-robotics.jpg" alt="">
+        <img class="stage__hero-photo__img stage__hero-photo__img--twelve" src="assets/companies/twelve.jpg" alt="">
       </div>
       <div class="stage__datum" aria-hidden="true"></div>
 
@@ -233,7 +237,7 @@
   </div>
 
   <script src="js/portfolio-data.js?v=28" defer></script>
-  <script src="js/main.js?v=25" defer></script>
+  <script src="js/main.js?v=26" defer></script>
   <script src="js/shader.js?v=21" defer></script>
 </body>
 </html>

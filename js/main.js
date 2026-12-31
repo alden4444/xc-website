@@ -354,6 +354,23 @@
   // Architectural full-bleed media cells (live link sync + alternating crossfade)
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  // Cover hero blur-dissolve reel (Canvas, Zipline, FarmWise, Path Robotics, Twelve)
+  const heroReel = document.querySelector('[data-hero-reel]');
+  if (heroReel) {
+    const heroSlides = Array.from(heroReel.querySelectorAll('.stage__hero-photo__img'));
+    const reelInterval = Number(heroReel.dataset.heroReel) || 6400;
+    let heroIdx = 0;
+
+    if (!reduceMotion && heroSlides.length >= 2) {
+      setInterval(() => {
+        if (document.hidden) return;
+        if (isDesktop() && activeIndex !== 0) return;
+        heroIdx = (heroIdx + 1) % heroSlides.length;
+        heroSlides.forEach((img, i) => img.classList.toggle('is-active', i === heroIdx));
+      }, reelInterval);
+    }
+  }
+
   document.querySelectorAll('[data-gallery]').forEach((root) => {
     const imgs = Array.from(root.querySelectorAll('.media-cell__img'));
     const caption = root.querySelector('[data-gallery-caption]');
