@@ -366,7 +366,7 @@
     } else {
       setTimeout(() => {
         heroAccent.classList.add('is-revealed');
-      }, 1800);
+      }, 3000);
     }
   }
 

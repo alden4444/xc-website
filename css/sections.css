@@ -30,10 +30,10 @@
   transform: translate3d(0, 4px, 0);
   text-shadow: 0 0 24px rgba(67, 132, 197, 0.32);
   transition:
-    opacity 3.6s cubic-bezier(0.4, 0, 0.2, 1),
-    filter 1.8s ease-out,
-    transform 2.2s cubic-bezier(0.22, 1, 0.36, 1),
-    text-shadow 3.6s cubic-bezier(0.4, 0, 0.2, 1);
+    opacity 3s cubic-bezier(0.4, 0, 0.2, 1),
+    filter 1.5s ease-out,
+    transform 2s cubic-bezier(0.22, 1, 0.36, 1),
+    text-shadow 3s cubic-bezier(0.4, 0, 0.2, 1);
   will-change: opacity, filter, transform;
 }
 
