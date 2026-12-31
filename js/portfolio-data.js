@@ -405,7 +405,7 @@ window.XPLORER_PORTFOLIO = [
   {
     "name": "KonstructIQ",
     "desc": "AI construction management and estimating",
-    "sector": "Enterprise",
+    "sector": "Construction",
     "exit": false,
     "ipo": false,
     "outcome": "",
