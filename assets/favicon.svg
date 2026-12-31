@@ -1,8 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
   <rect width="64" height="64" rx="14" fill="#08111e"/>
-  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" fill="none" stroke="#8dbbec" stroke-opacity="0.24" stroke-width="1.5"/>
-  <g transform="translate(15.2 11.5) scale(0.48)">
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" fill="none" stroke="#4384c5" stroke-opacity="0.28" stroke-width="1.5"/>
+  <g transform="translate(4.95 17.63) scale(0.3811)">
     <polygon fill="#ffffff" points="42.86,36.22 67.97,0.32 53.22,0.32 34.85,26.29 16.58,0.32 1.94,0.32 27.26,36.76 0.02,75.11 14.76,75.11 34.85,46.91 55.04,75.11 70.11,75.11 42.86,36.22"/>
   </g>
-  <rect x="16" y="51.5" width="32" height="3" rx="1.5" fill="#4384c5"/>
+  <g transform="translate(-170.48 -97.26) scale(1.1656)">
+    <path fill="#4384c5" d="M187.67,98.67c-7.15,0-12.71,5.28-12.71,12.15a12.25,12.25,0,0,0,12.57,12.3,13.75,13.75,0,0,0,9.37-4l-2.42-2.7a10,10,0,0,1-6.74,2.87,8.52,8.52,0,1,1,0-17,9.48,9.48,0,0,1,6.74,3.08l2.38-3a13.33,13.33,0,0,0-9.19-3.73"/>
+  </g>
 </svg>
