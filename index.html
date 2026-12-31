@@ -10,13 +10,13 @@
   <link rel="icon" href="assets/favicon.ico">
   <link rel="stylesheet" href="css/fonts.css?v=21">
   <link rel="stylesheet" href="css/tokens.css?v=21">
-  <link rel="stylesheet" href="css/layout.css?v=27">
+  <link rel="stylesheet" href="css/layout.css?v=28">
   <link rel="stylesheet" href="css/sections.css?v=29">
 </head>
 <body>
   <a class="skip-link" href="#overview">Skip to content</a>
 
-  <div class="shell">
+  <div class="shell is-overview">
     <!-- Mobile Top Bar -->
     <header class="mobile-bar">
       <a class="mobile-bar__logo" href="#overview" data-page-target="overview" aria-label="Xplorer Capital">
@@ -74,8 +74,11 @@
       <div class="stage__datum" aria-hidden="true"></div>
 
       <div class="wheel">
-        <!-- Page 0 · Overview -->
+        <!-- Page 0 · Overview (full-width cover; sidebar glides in on scroll) -->
         <section id="overview" class="page" data-page="0" data-state="active" aria-label="Overview">
+          <a class="overview-logo" href="#overview" data-page-target="overview" aria-label="Xplorer Capital">
+            <img src="assets/xplorer-capital-light.svg" alt="Xplorer Capital" width="140" height="30">
+          </a>
           <div class="page__upper">
             <h1 class="display-title">Transforming traditional<br>industries <span class="display-title__accent">on a global scale</span></h1>
           </div>
@@ -237,7 +240,7 @@
   </div>
 
   <script src="js/portfolio-data.js?v=28" defer></script>
-  <script src="js/main.js?v=28" defer></script>
+  <script src="js/main.js?v=29" defer></script>
   <script src="js/shader.js?v=21" defer></script>
 </body>
 </html>

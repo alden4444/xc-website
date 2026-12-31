@@ -1,6 +1,7 @@
 (() => {
   const pages = Array.from(document.querySelectorAll('.page[data-page]'));
   const navLinks = Array.from(document.querySelectorAll('[data-page-target]'));
+  const shellEl = document.querySelector('.shell');
   const stageEl = document.querySelector('.stage');
   const pfScroll = document.getElementById('portfolio');
   const pfSearch = document.getElementById('pf-search');
@@ -26,6 +27,9 @@
     });
 
     const activeId = pages[activeIndex].id;
+    if (shellEl) {
+      shellEl.classList.toggle('is-overview', activeId === 'overview');
+    }
     if (stageEl) {
       stageEl.dataset.stagePage = String(activeIndex);
       stageEl.classList.toggle('is-overview', activeId === 'overview');
