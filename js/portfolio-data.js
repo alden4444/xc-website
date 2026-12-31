@@ -652,7 +652,7 @@ window.XPLORER_PORTFOLIO = [
   {
     "name": "Viabot",
     "desc": "Autonomous property care robots",
-    "sector": "Manufacturing",
+    "sector": "Real Estate",
     "exit": false,
     "ipo": false,
     "outcome": "",
