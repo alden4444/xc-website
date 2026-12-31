@@ -508,7 +508,7 @@ window.XPLORER_PORTFOLIO = [
   },
   {
     "name": "EverestLabs",
-    "desc": "AI for recycling facilities",
+    "desc": "Robotics for recycling facilities",
     "sector": "Energy",
     "exit": false,
     "ipo": false,
