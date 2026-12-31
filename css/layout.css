@@ -220,15 +220,15 @@ button {
 
 .stage__hero-photo__img {
   position: absolute;
-  inset: -28px;
-  width: calc(100% + 56px);
-  height: calc(100% + 56px);
+  inset: -24px;
+  width: calc(100% + 48px);
+  height: calc(100% + 48px);
   max-width: none;
   object-fit: cover;
   opacity: 0;
   z-index: 1;
-  filter: blur(18px) saturate(var(--slide-sat, 0.74)) contrast(1.06) brightness(var(--slide-bright, 0.88));
-  transform: scale(1.055);
+  filter: blur(14px) saturate(var(--slide-sat, 0.72)) contrast(1.05) brightness(var(--slide-bright, 0.84));
+  transform: scale(1.045);
   transition:
     opacity 1.35s cubic-bezier(0.22, 1, 0.36, 1),
     filter 1.45s cubic-bezier(0.22, 1, 0.36, 1),
@@ -237,44 +237,44 @@ button {
 }
 
 .stage__hero-photo__img.is-active {
-  opacity: var(--slide-opacity, 0.76);
+  opacity: var(--slide-opacity, 0.6);
   z-index: 2;
-  filter: blur(2px) saturate(var(--slide-sat, 0.74)) contrast(1.06) brightness(var(--slide-bright, 0.88));
-  transform: scale(1.01);
+  filter: blur(0px) saturate(var(--slide-sat, 0.72)) contrast(1.05) brightness(var(--slide-bright, 0.84));
+  transform: scale(1);
 }
 
 .stage__hero-photo__img--canvas {
-  --slide-opacity: 0.78;
-  --slide-sat: 0.74;
-  --slide-bright: 0.92;
+  --slide-opacity: 0.62;
+  --slide-sat: 0.72;
+  --slide-bright: 0.86;
   object-position: 56% 58%;
 }
 
 .stage__hero-photo__img--zipline {
-  --slide-opacity: 0.74;
-  --slide-sat: 0.86;
-  --slide-bright: 0.82;
+  --slide-opacity: 0.56;
+  --slide-sat: 0.82;
+  --slide-bright: 0.78;
   object-position: 28% 42%;
 }
 
 .stage__hero-photo__img--farmwise {
-  --slide-opacity: 0.72;
-  --slide-sat: 0.76;
-  --slide-bright: 0.8;
+  --slide-opacity: 0.56;
+  --slide-sat: 0.74;
+  --slide-bright: 0.76;
   object-position: 36% 52%;
 }
 
 .stage__hero-photo__img--path {
-  --slide-opacity: 0.8;
-  --slide-sat: 0.82;
-  --slide-bright: 0.92;
+  --slide-opacity: 0.64;
+  --slide-sat: 0.8;
+  --slide-bright: 0.88;
   object-position: 62% 48%;
 }
 
 .stage__hero-photo__img--twelve {
-  --slide-opacity: 0.68;
-  --slide-sat: 0.72;
-  --slide-bright: 0.76;
+  --slide-opacity: 0.54;
+  --slide-sat: 0.7;
+  --slide-bright: 0.74;
   object-position: 54% 48%;
 }
 
@@ -284,8 +284,8 @@ button {
   inset: 0;
   z-index: 3;
   background:
-    linear-gradient(96deg, rgba(8, 17, 30, 0.78) 0%, rgba(8, 17, 30, 0.42) 44%, rgba(8, 17, 30, 0.16) 100%),
-    linear-gradient(180deg, rgba(8, 17, 30, 0.24) 0%, rgba(8, 17, 30, 0.06) 46%, rgba(8, 17, 30, 0.52) 100%);
+    linear-gradient(96deg, rgba(8, 17, 30, 0.8) 0%, rgba(8, 17, 30, 0.48) 46%, rgba(8, 17, 30, 0.24) 100%),
+    linear-gradient(180deg, rgba(8, 17, 30, 0.26) 0%, rgba(8, 17, 30, 0.08) 46%, rgba(8, 17, 30, 0.56) 100%);
 }
 
 /* Stationary 1px horizontal hairline continuing straight across from the left rail */
@@ -643,6 +643,6 @@ button {
   }
 
   .stage__hero-photo__img.is-active {
-    filter: blur(2px) saturate(var(--slide-sat, 0.74)) contrast(1.06) brightness(var(--slide-bright, 0.88));
+    filter: blur(0px) saturate(var(--slide-sat, 0.72)) contrast(1.05) brightness(var(--slide-bright, 0.84));
   }
 }

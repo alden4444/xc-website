@@ -355,6 +355,17 @@
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Cover hero blur-dissolve reel (Canvas, Zipline, FarmWise, Path Robotics, Twelve)
+  const heroAccent = document.querySelector('.display-title__accent');
+  if (heroAccent) {
+    if (reduceMotion) {
+      heroAccent.classList.add('is-revealed');
+    } else {
+      setTimeout(() => {
+        heroAccent.classList.add('is-revealed');
+      }, 1500);
+    }
+  }
+
   const heroReel = document.querySelector('[data-hero-reel]');
   if (heroReel) {
     const heroSlides = Array.from(heroReel.querySelectorAll('.stage__hero-photo__img'));
