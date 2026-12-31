@@ -105,7 +105,7 @@ window.XPLORER_PORTFOLIO = [
   },
   {
     "name": "Bonsai",
-    "desc": "Modular farm robotics",
+    "desc": "Autonomous farm robotics",
     "sector": "Agriculture",
     "exit": false,
     "ipo": false,
