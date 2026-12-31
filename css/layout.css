@@ -155,6 +155,20 @@ button {
 .rail__logo {
   display: inline-block;
   width: 140px;
+  opacity: 1;
+  filter: blur(0px);
+  transition:
+    opacity 4.5s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 4.2s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, filter;
+}
+
+.shell.is-overview .rail__logo {
+  opacity: 0;
+  filter: blur(8px);
+  transition:
+    opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.55s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .rail__logo img {
@@ -717,6 +731,7 @@ button {
   }
 
   .rail,
+  .rail__logo,
   .rail__nav-wrap,
   .overview-logo {
     transition: opacity 0.25s ease;
