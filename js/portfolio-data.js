@@ -307,9 +307,9 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "Acquired by Toro",
     "logo": "assets/logos/left-hand-robotics.png",
     "href": "",
-    "photo": "",
+    "photo": "assets/companies/left-hand-robotics.jpg",
     "closed": false,
-    "logoHasName": true
+    "logoHasName": false
   },
   {
     "name": "SVG Media",
