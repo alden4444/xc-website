@@ -300,9 +300,9 @@ button {
   filter: blur(14px) saturate(var(--slide-sat, 0.72)) contrast(1.05) brightness(var(--slide-bright, 0.84));
   transform: scale(1.045);
   transition:
-    opacity 0.95s cubic-bezier(0.22, 1, 0.36, 1),
-    filter 1.05s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+    opacity 2.1s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 2.2s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 2.4s cubic-bezier(0.22, 1, 0.36, 1);
   will-change: opacity, filter, transform;
 }
 
