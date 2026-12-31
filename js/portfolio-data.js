@@ -598,19 +598,6 @@ window.XPLORER_PORTFOLIO = [
     "logoHasName": true
   },
   {
-    "name": "Durable",
-    "desc": "AI business software",
-    "sector": "Enterprise",
-    "exit": false,
-    "ipo": false,
-    "outcome": "",
-    "logo": "assets/logos/durable.png",
-    "href": "https://durable.com/",
-    "photo": "",
-    "closed": false,
-    "logoHasName": true
-  },
-  {
     "name": "Enhatch",
     "desc": "AI surgical planning software",
     "sector": "Health",
@@ -683,6 +670,19 @@ window.XPLORER_PORTFOLIO = [
     "ipo": false,
     "outcome": "",
     "logo": "assets/logos/digisure.png",
+    "href": "",
+    "photo": "",
+    "closed": true,
+    "logoHasName": true
+  },
+  {
+    "name": "Durable",
+    "desc": "AI business software",
+    "sector": "Enterprise",
+    "exit": false,
+    "ipo": false,
+    "outcome": "",
+    "logo": "assets/logos/durable.png",
     "href": "",
     "photo": "",
     "closed": true,
