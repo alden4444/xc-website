@@ -23,21 +23,25 @@
 
 .display-title__accent {
   display: inline-block;
-  color: var(--blue-bright);
+  font-weight: 350;
+  color: #a6cbf2;
   opacity: 0;
-  filter: blur(12px);
-  transform: translateY(4px);
+  filter: blur(10px);
+  transform: translate3d(0, 6px, 0);
+  text-shadow: 0 0 28px rgba(127, 178, 234, 0.28);
   transition:
-    opacity 2.2s cubic-bezier(0.22, 1, 0.36, 1),
-    filter 2.2s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 2.2s cubic-bezier(0.22, 1, 0.36, 1);
+    opacity 1.45s cubic-bezier(0.16, 1, 0.3, 1),
+    filter 1.55s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 1.55s cubic-bezier(0.16, 1, 0.3, 1),
+    text-shadow 1.8s cubic-bezier(0.16, 1, 0.3, 1);
   will-change: opacity, filter, transform;
 }
 
 .display-title__accent.is-revealed {
   opacity: 1;
   filter: blur(0px);
-  transform: translateY(0);
+  transform: translate3d(0, 0, 0);
+  text-shadow: 0 0 0 rgba(127, 178, 234, 0);
 }
 
 .section-title {
