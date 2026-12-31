@@ -710,7 +710,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/magway.png",
     "href": "",
-    "photo": "",
+    "photo": "assets/companies/magway.jpg",
     "closed": true,
     "logoHasName": true
   },
