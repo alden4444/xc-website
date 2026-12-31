@@ -639,7 +639,7 @@ window.XPLORER_PORTFOLIO = [
   {
     "name": "Spectacular Labs",
     "desc": "Rapid on-site pathogen testing",
-    "sector": "Agriculture",
+    "sector": "Health",
     "exit": false,
     "ipo": false,
     "outcome": "",
