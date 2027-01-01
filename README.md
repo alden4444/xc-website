@@ -1,8 +1,8 @@
-# Xplorer Capital website redesign
+# Xplorer Capital
 
-A demo of a new site for Xplorer Capital, with a homepage and a portfolio page. This is not the official site.
+The website for Xplorer Capital, with a homepage and a portfolio page.
 
-https://alden4444.github.io/xc-website/
+https://xc.vc
 
 Plain HTML, CSS and JavaScript with no build step. To run it, serve the folder:
 
